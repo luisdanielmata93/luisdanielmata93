@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" width="200" height="180">
+  <style>
+    .duende {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: vanish 5s infinite ease-in-out;
+    }
+    .hand-l { animation: typeL 0.4s infinite alternate ease-in-out; }
+    .hand-r { animation: typeR 0.4s infinite alternate ease-in-out; }
+    .sparkle-1 { transform-box: fill-box; transform-origin: center; animation: poof 5s infinite ease-out; }
+    .sparkle-2 { transform-box: fill-box; transform-origin: center; animation: poof 5s 0.15s infinite ease-out; }
+    .sparkle-3 { transform-box: fill-box; transform-origin: center; animation: poof 5s 0.3s infinite ease-out; }
+    .cursor { animation: blink 0.9s infinite steps(1); }
+
+    @keyframes vanish {
+      0%, 32%   { opacity: 1; transform: translateY(0px) scale(1); }
+      45%, 72%  { opacity: 0; transform: translateY(-10px) scale(0.92); }
+      85%, 100% { opacity: 1; transform: translateY(0px) scale(1); }
+    }
+    @keyframes poof {
+      0%, 30%   { opacity: 0; transform: translateY(6px) scale(0.4); }
+      44%       { opacity: 1; transform: translateY(-6px) scale(1.15); }
+      62%, 100% { opacity: 0; transform: translateY(-18px) scale(0.5); }
+    }
+    @keyframes typeL { from { transform: translateY(0); } to { transform: translateY(-4px); } }
+    @keyframes typeR { from { transform: translateY(-4px); } to { transform: translateY(0); } }
+    @keyframes blink { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
+  </style>
+
+  
+  <g class="duende">
+    
+    <ellipse cx="100" cy="116" rx="34" ry="26" fill="#238636" />
+    <path d="M 80 100 L 100 112 L 120 100" fill="none" stroke="#3FB950" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+    
+    <polygon points="71,76 47,66 67,89" fill="#F2C9A0" />
+    <polygon points="69,78 55,71 67,85" fill="#E0A878" />
+    <polygon points="129,76 153,66 133,89" fill="#F2C9A0" />
+    <polygon points="131,78 145,71 133,85" fill="#E0A878" />
+
+    
+    <ellipse cx="100" cy="80" rx="29" ry="25" fill="#F2C9A0" />
+
+    
+    <path d="M 67 59 Q 94 6 142 22 Q 120 34 133 59 Z" fill="#238636" />
+    <ellipse cx="100" cy="59" rx="35" ry="8" fill="#2EA043" />
+    <path d="M 70 57 Q 100 63 130 57" fill="none" stroke="#161B22" stroke-width="5" stroke-linecap="round" />
+    <rect x="94" y="53" width="12" height="8" rx="2" fill="none" stroke="#FFA657" stroke-width="2.2" />
+    <circle cx="142" cy="22" r="5" fill="#FFA657" />
+
+    
+    <rect x="76" y="72" width="19" height="13" rx="4" fill="#58A6FF" fill-opacity="0.18" stroke="#30363D" stroke-width="2" />
+    <rect x="105" y="72" width="19" height="13" rx="4" fill="#58A6FF" fill-opacity="0.18" stroke="#30363D" stroke-width="2" />
+    <line x1="95" y1="78" x2="105" y2="78" stroke="#30363D" stroke-width="2" />
+
+    <circle cx="85.5" cy="78.5" r="3" fill="#161B22" />
+    <circle cx="86.7" cy="77.3" r="1" fill="#FFFFFF" />
+    <circle cx="114.5" cy="78.5" r="3" fill="#161B22" />
+    <circle cx="115.7" cy="77.3" r="1" fill="#FFFFFF" />
+
+    
+    <ellipse cx="78" cy="89" rx="4" ry="2" fill="#FF9EBB" opacity="0.55" />
+    <ellipse cx="122" cy="89" rx="4" ry="2" fill="#FF9EBB" opacity="0.55" />
+    <path d="M 92 92 Q 100 98 109 91" fill="none" stroke="#8C5A3C" stroke-width="2" stroke-linecap="round" />
+
+    
+    <ellipse class="hand-l" cx="76" cy="147" rx="8" ry="6" fill="#F2C9A0" stroke="#161B22" stroke-width="1.5" />
+    <ellipse class="hand-r" cx="124" cy="147" rx="8" ry="6" fill="#F2C9A0" stroke="#161B22" stroke-width="1.5" />
+  </g>
+
+  
+  <g class="sparkle-1">
+    <path d="M 64 52 L 67 60 L 75 63 L 67 66 L 64 74 L 61 66 L 53 63 L 61 60 Z" fill="#7EE787" />
+    <circle cx="136" cy="88" r="4" fill="#D2A8FF" />
+  </g>
+  <g class="sparkle-2">
+    <path d="M 134 42 L 136 48 L 142 50 L 136 52 L 134 58 L 132 52 L 126 50 L 132 48 Z" fill="#FFA657" />
+    <circle cx="80" cy="40" r="3.5" fill="#58A6FF" />
+  </g>
+  <g class="sparkle-3">
+    <path d="M 100 66 L 103 73 L 110 76 L 103 79 L 100 86 L 97 79 L 90 76 L 97 73 Z" fill="#58A6FF" />
+    <circle cx="116" cy="96" r="3" fill="#7EE787" />
+  </g>
+
+  
+  <rect x="46" y="108" width="108" height="44" rx="6" fill="#161B22" stroke="#58A6FF" stroke-width="2" />
+  <rect x="36" y="150" width="128" height="10" rx="4" fill="#21262D" stroke="#58A6FF" stroke-width="1.5" />
+
+  
+  <rect x="58" y="118" width="28" height="4" rx="2" fill="#7EE787" />
+  <rect x="92" y="118" width="24" height="4" rx="2" fill="#58A6FF" />
+  <rect x="58" y="128" width="46" height="4" rx="2" fill="#D2A8FF" />
+  <rect x="110" y="128" width="22" height="4" rx="2" fill="#FFA657" />
+  <rect x="58" y="138" width="34" height="4" rx="2" fill="#79C0FF" />
+  <rect class="cursor" x="96" y="137" width="4" height="6" rx="1" fill="#7EE787" />
+</svg>
